@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payton Rhyan — Portfolio</title>
+<meta name="description" content="Payton Rhyan: arts administrator, producer, writer and researcher. Programs, grants, events, marketing and arts journalism from Salt Lake City to New York.">
+<meta property="og:title" content="Payton Rhyan — Portfolio">
+<meta property="og:description" content="Arts administrator, producer, writer and researcher. A retrospective in four acts.">
+<meta property="og:image" content="payton-headshot.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Ccircle r='50' fill='%235A0F1E'/%3E%3Cpath d='M0-38L3-3L38 0L3 3L0 38L-3 3L-38 0L-3-3Z' fill='%23E6C878'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=DM+Mono:wght@400;500&family=Gloock&family=Instrument+Serif:ital@0;1&family=Pinyon+Script&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#5A0F1E; --wine-deep:#3E0913; --wine-mid:#8E1A2C; --red:#B01C2A;
+  --blush:#F6C9D3; --blush-soft:#FBE3E9; --rose:#E89AAE; --cream:#FBF4EC; --paper:#FFFDF8;
+  --gold:#C9A24A; --gold-soft:#E6C878; --ink:#3A0A14; --muted:#6B3341;
+  --serif:Gloock, Georgia, serif; --ital:'Instrument Serif', Georgia, serif;
+  --script:'Pinyon Script', cursive; --hand:Yellowtail, cursive; --mono:'DM Mono', ui-monospace, monospace;
+  --sans:Archivo, system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.22em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* ---------- NAV ---------- */
+nav.top{position:sticky;top:0;z-index:20;background:rgba(62,9,19,.94);backdrop-filter:blur(6px);color:var(--cream)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.brand{font-family:var(--script);font-size:30px;line-height:1;color:var(--blush);text-decoration:none;white-space:nowrap}
+nav.top ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;flex-wrap:wrap;justify-content:flex-end}
+nav.top a.chip{display:inline-block;text-decoration:none;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;padding:7px 12px;border:1px solid rgba(230,200,120,.45);border-radius:999px;color:var(--gold-soft)}
+nav.top a.chip:hover{background:var(--gold);color:var(--wine-deep)}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;overflow:hidden;color:var(--cream);
+  background:
+   radial-gradient(ellipse 46% 60% at 50% 44%, rgba(255,220,230,.30), transparent 70%),
+   repeating-linear-gradient(90deg,#3E0913 0,#6E1222 26px,#8E1A2C 44px,#6E1222 62px,#3E0913 88px)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;
+  background:radial-gradient(circle at 30px 0,transparent 29px,var(--cream) 30px) 0 0/60px 60px repeat-x}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,64px);align-items:center;padding-top:72px;padding-bottom:120px}
+.hero h1{margin:14px 0 0;font-weight:400;line-height:.95}
+.hero h1 .starring{display:block;font-family:var(--mono);font-size:14px;letter-spacing:.4em;color:var(--gold-soft);margin-bottom:6px}
+.hero h1 .name{font-family:var(--script);font-size:clamp(76px,11vw,148px);color:var(--blush);text-shadow:0 4px 0 rgba(0,0,0,.18)}
+.hero .billing{margin:22px 0 0;font-family:var(--ital);font-style:italic;font-size:clamp(22px,2.6vw,30px);line-height:1.3;color:#FBE3E9;max-width:30ch}
+.hero .roles{margin:26px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;padding:7px 13px;border-radius:999px;border:1.5px solid var(--gold-soft);color:var(--gold-soft);white-space:nowrap}
+.hero .cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-family:var(--mono);font-size:13px;letter-spacing:.14em;padding:15px 26px;border-radius:999px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:var(--wine-deep)}
+.btn.ghost{border:1.5px solid var(--blush);color:var(--blush)}
+.btn.wine{background:var(--wine);color:var(--cream)}
+.portrait{position:relative;justify-self:center;width:min(380px,100%)}
+.portrait .arch{border-radius:220px 220px 14px 14px;overflow:hidden;box-shadow:0 0 0 10px var(--gold),0 0 0 14px rgba(251,244,236,.25),0 30px 60px rgba(0,0,0,.35);aspect-ratio:4/5;background:var(--blush)}
+.portrait .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.portrait .note{position:absolute;right:-10px;bottom:-22px;background:var(--cream);color:var(--wine);font-family:var(--hand);font-size:26px;padding:8px 20px 10px;border-radius:12px;transform:rotate(-4deg);box-shadow:4px 6px 0 var(--wine-deep)}
+.spark{position:absolute;pointer-events:none;color:var(--gold-soft)}
+.spark svg{display:block}
+@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.08) rotate(12deg)}}
+.spark{animation:twinkle 3.4s ease-in-out infinite}
+.spark:nth-of-type(2n){animation-delay:1.1s}.spark:nth-of-type(3n){animation-delay:2.2s}
+@media (prefers-reduced-motion:reduce){.spark{animation:none}html{scroll-behavior:auto}.ticker .run{animation:none}}
+
+/* ---------- TICKER ---------- */
+.ticker{background:var(--gold);color:var(--wine-deep);overflow:hidden;white-space:nowrap;border-block:2px solid var(--wine-deep)}
+.ticker .run{display:inline-block;padding:13px 0;font-family:var(--mono);font-size:13px;letter-spacing:.2em;animation:slide 38s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- SECTION HEADS ---------- */
+section{padding:clamp(70px,9vw,110px) 0}
+.act-head{text-align:center;margin:0 auto 52px;max-width:760px}
+.act-head .eyebrow{color:var(--red)}
+.act-head h2{margin:10px 0 0;font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,66px);line-height:1.02;color:var(--wine)}
+.act-head h2 em{font-family:var(--script);font-style:normal;font-size:1.22em;color:var(--red);font-weight:400}
+.act-head p{margin:16px auto 0;color:var(--muted);font-size:18px;max-width:58ch}
+.divider{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:18px auto 0}
+.divider::before,.divider::after{content:"";height:1.5px;width:70px;background:currentColor}
+
+/* ---------- PLAYBILL AT A GLANCE ---------- */
+.glance{background:var(--paper)}
+.playbill{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:18px}
+.stat{position:relative;background:var(--cream);border:1.5px solid var(--rose);border-radius:20px;padding:26px 22px 22px;text-align:center}
+.stat::before{content:"";position:absolute;inset:7px;border:1px dashed rgba(176,28,42,.35);border-radius:14px;pointer-events:none}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(38px,4.4vw,52px);line-height:1;color:var(--wine)}
+.stat span{display:block;margin-top:10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;color:var(--red);text-transform:uppercase}
+.bio{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.bio p{margin:0 0 14px}
+.bio .lead{font-family:var(--ital);font-style:italic;font-size:clamp(24px,2.6vw,30px);line-height:1.3;color:var(--wine)}
+.edu{background:var(--wine);color:var(--cream);border-radius:24px;padding:28px 30px;box-shadow:0 0 0 8px var(--paper),0 0 0 10px var(--gold)}
+.edu h3{margin:0 0 14px;font-family:var(--mono);font-weight:400;font-size:12.5px;letter-spacing:.2em;color:var(--gold-soft)}
+.edu .deg{padding:12px 0;border-top:1px dashed rgba(246,201,211,.4)}
+.edu .deg:first-of-type{border-top:0;padding-top:0}
+.edu .deg strong{display:block;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2}
+.edu .deg small{display:block;margin-top:4px;color:var(--blush);font-size:14.5px}
+.award{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:var(--gold);color:var(--wine-deep);font-family:var(--mono);font-size:11px;letter-spacing:.1em;padding:6px 12px;border-radius:999px}
+
+/* ---------- ACT CARDS ---------- */
+.act1{background:var(--blush-soft)}
+.act2{background:repeating-linear-gradient(90deg,#F6C9D3 0,#F6C9D3 28px,#FBF4EC 28px,#FBF4EC 56px)}
+.act3{background:var(--paper)}
+.act4{background:var(--wine-deep);color:var(--cream)}
+.act4 .act-head h2{color:var(--cream)}.act4 .act-head h2 em{color:var(--blush)}.act4 .act-head p{color:var(--blush)}.act4 .act-head .eyebrow{color:var(--gold-soft)}
+
+.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:var(--cream);border-radius:28px;overflow:hidden;box-shadow:0 18px 0 -8px rgba(90,15,30,.18);margin-bottom:28px}
+.feature .copy{padding:clamp(26px,4vw,46px)}
+.feature .role{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--red)}
+.feature h3{margin:8px 0 4px;font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.6vw,42px);line-height:1.06;color:var(--wine)}
+.feature .when{font-family:var(--ital);font-style:italic;font-size:19px;color:var(--muted)}
+.feature ul{margin:18px 0 0;padding:0;list-style:none}
+.feature li{position:relative;padding-left:26px;margin:0 0 10px}
+.feature li::before{content:"✦";position:absolute;left:0;top:0;color:var(--gold)}
+.feature .numbers{background:var(--wine);color:var(--cream);padding:clamp(26px,4vw,46px);display:grid;grid-template-columns:1fr 1fr;gap:22px 18px;align-content:center;position:relative}
+.feature .numbers::before{content:"FY26 PLAYBILL";position:absolute;top:18px;left:clamp(26px,4vw,46px);font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--gold-soft)}
+.feature .numbers div{padding-top:18px}
+.feature .numbers b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--blush)}
+.feature .numbers span{display:block;margin-top:6px;font-size:13.5px;color:#F3D9DF}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px}
+.card{position:relative;background:var(--cream);border-radius:22px;padding:30px 28px 28px;border:1.5px solid rgba(90,15,30,.14);display:flex;flex-direction:column}
+.card .role{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;color:var(--red)}
+.card h3{margin:8px 0 2px;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;color:var(--wine)}
+.card .when{font-family:var(--ital);font-style:italic;font-size:17px;color:var(--muted)}
+.card p{margin:12px 0 0;font-size:15.5px}
+.card .pills{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;padding:5px 10px;border-radius:999px;background:var(--blush);color:var(--wine-deep)}
+.card.ticket{border:0;background:var(--cream);box-shadow:0 0 0 1.5px var(--wine) inset}
+.card.ticket{background-image:radial-gradient(circle at 0 0,transparent 0,transparent 0);}
+.card.ticket .role::before{content:"✦ ";color:var(--gold)}
+.act2 .card{box-shadow:8px 8px 0 var(--wine)}
+.act2 .card .badge{position:absolute;top:-14px;right:22px;background:var(--gold);color:var(--wine-deep);font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;padding:6px 12px;border-radius:999px}
+
+/* ---------- WRITING ---------- */
+.press{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px}
+.clip{background:var(--cream);color:var(--ink);border-radius:6px;padding:28px 26px 24px;box-shadow:7px 7px 0 var(--gold);display:flex;flex-direction:column}
+.clip .src{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--red)}
+.clip h3{margin:10px 0 8px;font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.15;color:var(--wine)}
+.clip p{margin:0;font-size:15px;color:var(--muted)}
+.clip a.read{margin-top:auto;padding-top:16px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--wine)}
+.clip.big{grid-column:span 2;background:var(--blush)}
+.clip.big h3{font-size:32px}
+.reviews{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.shelf{border:1.5px solid rgba(230,200,120,.5);border-radius:22px;padding:26px 28px}
+.shelf h3{margin:0 0 14px;font-family:var(--mono);font-weight:400;font-size:12.5px;letter-spacing:.2em;color:var(--gold-soft)}
+.shelf ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.shelf li{counter-increment:n;display:flex;gap:14px;padding:11px 0;border-top:1px dashed rgba(246,201,211,.3)}
+.shelf li:first-child{border-top:0}
+.shelf li::before{content:counter(n,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--gold-soft);padding-top:4px}
+.shelf a{text-decoration:none;font-family:var(--serif);font-size:19px;line-height:1.3;color:var(--cream)}
+.shelf a:hover{color:var(--blush);text-decoration:underline}
+.shelf small{display:block;font-size:13.5px;color:var(--blush);margin-top:2px}
+
+/* ---------- THESIS ---------- */
+.thesis{background:var(--blush);position:relative;overflow:hidden}
+.thesis .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(26px,5vw,64px);align-items:center}
+.sun{aspect-ratio:1;border-radius:50%;max-width:420px;width:100%;justify-self:center;
+  background:repeating-conic-gradient(from 0deg,#E6C878 0 4deg,#F3DFA8 4deg 8deg);display:grid;place-items:center;box-shadow:0 0 0 12px var(--cream),0 0 0 14px var(--gold)}
+.sun .seal{width:62%;aspect-ratio:1;border-radius:50%;background:var(--wine);color:var(--cream);display:grid;place-items:center;text-align:center;padding:16px}
+.sun .seal b{display:block;font-family:var(--script);font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--blush)}
+.sun .seal span{display:block;margin-top:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--gold-soft)}
+.thesis h2{margin:10px 0 0;font-family:var(--serif);font-weight:400;font-size:clamp(36px,5vw,58px);line-height:1.04;color:var(--wine)}
+.thesis .sub{font-family:var(--ital);font-style:italic;font-size:22px;color:var(--wine-mid);margin:8px 0 0}
+.thesis p{margin:16px 0 0}
+.themes{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.themes span{background:var(--cream);border:1.5px solid var(--wine);color:var(--wine);border-radius:999px;padding:7px 14px;font-size:14px}
+
+/* ---------- TOOLKIT ---------- */
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:20px}
+.kit div{background:var(--cream);border-radius:20px;padding:24px;border-top:6px solid var(--gold)}
+.kit h3{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:24px;color:var(--wine)}
+.kit p{margin:0;font-size:15px;color:var(--muted)}
+
+/* ---------- ENCORE ---------- */
+.encore{background:var(--wine);color:var(--cream);text-align:center;position:relative;overflow:hidden}
+.encore .phone{width:170px;height:170px;margin:0 auto 22px}
+.encore h2{margin:0;font-family:var(--script);font-weight:400;font-size:clamp(64px,9vw,110px);line-height:1;color:var(--blush)}
+.encore p{margin:14px auto 0;max-width:52ch;color:#F3D9DF;font-size:18px}
+.envelope{margin:36px auto 0;max-width:560px;background:var(--wine-deep);border-radius:18px;padding:30px;position:relative;box-shadow:0 0 0 1.5px rgba(230,200,120,.5) inset}
+.envelope .heart{position:absolute;top:-20px;left:50%;transform:translateX(-50%);width:40px;height:40px;background:var(--blush);border-radius:50%;display:grid;place-items:center;color:var(--wine);font-size:20px;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.envelope a.mail{display:inline-block;font-family:var(--serif);font-size:clamp(22px,3vw,30px);color:var(--cream);text-decoration:none;word-break:break-word}
+.envelope a.mail:hover{color:var(--blush)}
+.envelope .links{margin-top:20px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+footer{background:var(--wine-deep);color:var(--rose);text-align:center;padding:26px 16px;font-family:var(--mono);font-size:12px;letter-spacing:.12em}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:900px){
+  .hero .wrap,.bio,.feature,.thesis .wrap,.reviews{grid-template-columns:1fr}
+  .hero .wrap{padding-top:44px;text-align:center}
+  .hero .billing{margin-left:auto;margin-right:auto}
+  .hero .roles,.hero .cta{justify-content:center}
+  .clip.big{grid-column:auto}
+  nav.top ul{display:none}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .feature .numbers{grid-template-columns:1fr 1fr}
+  .portrait .note{right:6px}
+}
+@media print{nav.top,.ticker{display:none}.hero{background:var(--wine)}section{padding:36px 0}}
+</style>
+</head>
+<body>
+
+<a class="sr" href="#program">Skip to content</a>
+
+<nav class="top" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">Payton Rhyan</a>
+    <ul>
+      <li><a class="chip" href="#program">PROGRAM</a></li>
+      <li><a class="chip" href="#act-1">ACT I</a></li>
+      <li><a class="chip" href="#act-2">ACT II</a></li>
+      <li><a class="chip" href="#act-3">ACT III</a></li>
+      <li><a class="chip" href="#act-4">ACT IV</a></li>
+      <li><a class="chip" href="#encore">CONTACT</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <span class="spark" style="top:12%;left:6%" aria-hidden="true"><svg width="34" height="34" viewBox="-50 -50 100 100"><path d="M0-50L5-5L50 0L5 5L0 50L-5 5L-50 0L-5-5Z" fill="currentColor"/></svg></span>
+  <span class="spark" style="top:70%;left:3%" aria-hidden="true"><svg width="20" height="20" viewBox="-50 -50 100 100"><path d="M0-50L5-5L50 0L5 5L0 50L-5 5L-50 0L-5-5Z" fill="currentColor"/></svg></span>
+  <span class="spark" style="top:18%;right:8%" aria-hidden="true"><svg width="26" height="26" viewBox="-50 -50 100 100"><path d="M0-50L5-5L50 0L5 5L0 50L-5 5L-50 0L-5-5Z" fill="currentColor"/></svg></span>
+  <span class="spark" style="top:60%;right:4%" aria-hidden="true"><svg width="38" height="38" viewBox="-50 -50 100 100"><path d="M0-50L5-5L50 0L5 5L0 50L-5 5L-50 0L-5-5Z" fill="currentColor"/></svg></span>
+  <span class="spark" style="top:84%;left:46%" aria-hidden="true"><svg width="18" height="18" viewBox="-50 -50 100 100"><path d="M0-50L5-5L50 0L5 5L0 50L-5 5L-50 0L-5-5Z" fill="currentColor"/></svg></span>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:var(--gold-soft)">✦ A retrospective in four acts ✦</div>
+      <h1><span class="starring">STARRING</span><span class="name">Payton Rhyan</span></h1>
+      <p class="billing">Arts administrator, producer, writer and researcher who builds the programs, systems and stories that keep culture alive.</p>
+      <div class="roles">
+        <span class="tag">PROGRAM DIRECTION</span><span class="tag">GRANTS</span><span class="tag">PRODUCING</span><span class="tag">MARKETING</span><span class="tag">ARTS JOURNALISM</span><span class="tag">CULTURAL POLICY</span>
+      </div>
+      <div class="cta">
+        <a class="btn gold" href="#act-1">SEE THE SHOW ✦</a>
+        <a class="btn ghost" href="#encore">DROP ME A LINE</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="arch"><img src="payton-headshot.jpg" alt="Portrait of Payton Rhyan smiling, in a gray vest" width="900" height="1125"></div>
+      <div class="note">let's play!</div>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div class="run">
+  STAGE MANAGEMENT ✦ PROGRAM DESIGN ✦ GRANT WRITING ✦ NONPROFIT FOUNDING ✦ EVENT PRODUCTION ✦ VIDEO &amp; SOCIAL ✦ ARTS REVIEWS ✦ RURAL ARTS RESEARCH ✦ CULTURAL POLICY ✦ STAGE MANAGEMENT ✦ PROGRAM DESIGN ✦ GRANT WRITING ✦ NONPROFIT FOUNDING ✦ EVENT PRODUCTION ✦ VIDEO &amp; SOCIAL ✦ ARTS REVIEWS ✦ RURAL ARTS RESEARCH ✦ CULTURAL POLICY ✦&nbsp;
+</div></div>
+
+<!-- ============ PROGRAM / AT A GLANCE ============ -->
+<section class="glance" id="program">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="eyebrow">Tonight's Program</div>
+      <h2>The show <em>at a glance</em></h2>
+      <div class="divider" aria-hidden="true">✦</div>
+    </div>
+    <div class="playbill">
+      <div class="stat"><b>39,734</b><span>Students enrolled in a literacy program I led</span></div>
+      <div class="stat"><b>41.7M</b><span>Minutes read in one school year</span></div>
+      <div class="stat"><b>114</b><span>Schools across Utah &amp; Wyoming</span></div>
+      <div class="stat"><b>30</b><span>Direct reports as a technical director</span></div>
+      <div class="stat"><b>2</b><span>Nonprofits co-founded</span></div>
+      <div class="stat"><b>2025</b><span>NYU Outstanding Research Award</span></div>
+    </div>
+    <div class="bio">
+      <div>
+        <p class="lead">I grew up in Montana, spent most of my life in Utah, and took my first-ever flight to move to New York for graduate school.</p>
+        <p>I started backstage. A BFA in stage management taught me to run a room, keep a hundred moving parts on cue and take care of the people making the work. That training became a career in arts administration: technical direction and grant management in county government, a statewide literacy program, and two nonprofits I helped found.</p>
+        <p>Alongside that, I write. I review theater and profile artists for SLUG Magazine, and I've written commentary for The Salt Lake Tribune. My award-winning NYU research looks at how rural arts organizations hold their towns together. Wherever I work, I'm after the same thing: making people feel seen, heard and important, and protecting the stories that communities pass down.</p>
+      </div>
+      <div class="edu">
+        <h3>✦ EDUCATION</h3>
+        <div class="deg"><strong>MA, Performing Arts Administration</strong><small>New York University, Steinhardt · Cultural Policy &amp; Diplomacy</small><span class="award">✦ OUTSTANDING RESEARCH AWARD, 2025</span></div>
+        <div class="deg"><strong>BFA, Stage Management</strong><small>University of Utah</small></div>
+        <div class="deg"><strong>Independent study &amp; research abroad</strong><small>Research in several countries during my NYU program</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACT I ============ -->
+<section class="act1" id="act-1">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="eyebrow">Act I</div>
+      <h2>Programs <em>&amp; people</em></h2>
+      <p>Running large public programs: the operations, the partnerships and the details that make a big day feel effortless.</p>
+    </div>
+
+    <article class="feature">
+      <div class="copy">
+        <div class="role">PROGRAM MANAGER · KEN GARFF FOR GOOD</div>
+        <h3>KGFG Literacy Initiative <span style="font-family:var(--ital);font-style:italic;color:var(--red)">(Road to Success)</span></h3>
+        <div class="when">Aug 2025 – Nov 2026 · Salt Lake City</div>
+        <ul>
+          <li>Led a K–6 reading program that rewards students for daily reading, tracked on Beanstack, across Utah and Wyoming schools.</li>
+          <li>Managed a 12-person delivery team and the full prize pipeline: inventory, school allocation, routing and field delivery for 114 schools.</li>
+          <li>Ran end-of-semester assemblies joined by Garff family members, Utah First Lady Abby Cox and Swoop, and closed the year with a reading celebration at Loveland Living Planet Aquarium.</li>
+          <li>Grew the program from 43 schools to 97 in two years and added a Utah State Board of Education partnership that brought literacy nights statewide.</li>
+          <li>Wrote the FY26 annual report and impact statement.</li>
+        </ul>
+      </div>
+      <div class="numbers" aria-label="2025–26 school year results">
+        <div><b>97</b><span>schools in 24 districts</span></div>
+        <div><b>39,734</b><span>students enrolled</span></div>
+        <div><b>197,994</b><span>books read</span></div>
+        <div><b>36,853</b><span>prizes earned</span></div>
+        <div><b>81</b><span>bikes given away</span></div>
+        <div><b>$23K</b><span>in my529 scholarships to 23 students</span></div>
+      </div>
+    </article>
+
+    <div class="cards">
+      <article class="card ticket">
+        <div class="role">OPERATIONS DESIGN · KGFG</div>
+        <h3>The prize &amp; voucher machine</h3>
+        <div class="when">Built for the 2026–27 school year</div>
+        <p>I designed the system behind the prizes: a 17-tab Excel workbook for inventory, two allocation rounds, delivery slips and driver assignments. With it came an allocation planner and a mobile checklist so drivers could log deliveries in the field. It tracks 114 schools, 65 prize and voucher items and 12 drivers.</p>
+        <div class="pills"><span class="pill">EXCEL SYSTEMS</span><span class="pill">LOGISTICS</span><span class="pill">FIELD TOOLS</span></div>
+      </article>
+      <article class="card ticket">
+        <div class="role">DATA STORY · KGFG</div>
+        <h3>What Utah kids actually read</h3>
+        <div class="when">2025–26 school year</div>
+        <p>I combined the "Logged Books" exports from 82 schools, elementary through junior high, into a ranked list of the most-read books. It gave teachers and partners a clear picture of what students actually choose to read.</p>
+        <div class="pills"><span class="pill">DATA ANALYSIS</span><span class="pill">REPORTING</span></div>
+      </article>
+      <article class="card ticket">
+        <div class="role">TECHNICAL DIRECTOR · SALT LAKE COUNTY ARTS &amp; CULTURE</div>
+        <h3>Running the house</h3>
+        <div class="when">Jan 2020 – Dec 2023</div>
+        <p>I led technical production for the county's arts and culture division and managed a team of 30. That meant keeping venues, crews and shows running safely and on schedule.</p>
+        <div class="pills"><span class="pill">TECHNICAL PRODUCTION</span><span class="pill">TEAM OF 30</span></div>
+      </article>
+      <article class="card ticket">
+        <div class="role">ZOO, ARTS &amp; PARKS (ZAP) · SALT LAKE COUNTY</div>
+        <h3>Grants &amp; grantee engagement</h3>
+        <div class="when">Arts grant management &amp; communications</div>
+        <p>I handled all communications and grantee engagement for the county's arts grant program. I made videos spotlighting grantees and led grant-writing workshops to help applicants put their best case forward.</p>
+        <div class="pills"><span class="pill">GRANT MANAGEMENT</span><span class="pill">WORKSHOPS</span><span class="pill">VIDEO</span></div>
+      </article>
+      <article class="card ticket">
+        <div class="role">SALT LAKE COUNTY MAYOR'S OFFICE</div>
+        <h3>Government communications</h3>
+        <div class="when">Public sector</div>
+        <p>I worked on communications for the Salt Lake County Mayor's Office, bringing a storyteller's eye to public-sector messaging.</p>
+        <div class="pills"><span class="pill">COMMUNICATIONS</span><span class="pill">PUBLIC SECTOR</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACT II ============ -->
+<section class="act2" id="act-2">
+  <div class="wrap">
+    <div class="act-head" style="background:var(--cream);padding:30px 26px;border-radius:999px;max-width:820px">
+      <div class="eyebrow">Act II</div>
+      <h2>Founder <em>energy</em></h2>
+      <p>Building organizations from nothing, because someone should.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <span class="badge">SINCE 2018</span>
+        <div class="role">CO-FOUNDER &amp; TECHNICAL DIRECTOR</div>
+        <h3>Lord of Misrule Theatre Co.</h3>
+        <div class="when">Utah 501(c)(3) · Dec 2018 – present</div>
+        <p>This company brings theater and mutual aid together. Our productions engage Salt Lake's unsheltered community, and we partner with the University of Utah's prison education program. I lead a technical team of 10 to 15.</p>
+        <div class="pills"><span class="pill">NONPROFIT FOUNDING</span><span class="pill">MUTUAL AID</span><span class="pill">COMMUNITY ARTS</span></div>
+      </article>
+      <article class="card">
+        <span class="badge">SINCE 2024</span>
+        <div class="role">CO-FOUNDER &amp; DIRECTOR OF OPERATIONS</div>
+        <h3>Braving the Business</h3>
+        <div class="when">New York City 501(c)(3) · Aug 2024 – present</div>
+        <p>We run mentoring and networking programs that help young performers at NYU, Columbia and across New York make it in the industry. I built the board, which includes J. Harrison Ghee and other Broadway performers, and run operations for a team of about 10.</p>
+        <div class="pills"><span class="pill">BOARD BUILDING</span><span class="pill">MENTORSHIP</span><span class="pill">OPERATIONS</span></div>
+      </article>
+      <article class="card">
+        <span class="badge">NOW BOOKING</span>
+        <div class="role">FOUNDER</div>
+        <h3>Payton's Playhouse</h3>
+        <div class="when">Consulting studio · Salt Lake City · 2026</div>
+        <p>My consulting studio, tagline "Let's Play!", offers grant writing, program design and organizational systems for arts nonprofits, plus event and wedding production, travel planning, brand and social media, websites and invitations, and arts writing.</p>
+        <div class="pills"><span class="pill">CONSULTING</span><span class="pill">EVENTS</span><span class="pill">BRAND</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACT III ============ -->
+<section class="act3" id="act-3">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="eyebrow">Act III</div>
+      <h2>Marketing, media <em>&amp; making things</em></h2>
+      <p>Campaigns, content and tools I've built, from guerrilla marketing to web apps.</p>
+    </div>
+    <div class="cards">
+      <article class="card ticket">
+        <div class="role">MARKETING · EMURSIVE PRODUCTIONS, NYC</div>
+        <h3>Guerrilla theater marketing</h3>
+        <div class="when">Theater production company</div>
+        <p>I produced teaser videos for TikTok, Instagram and YouTube. I also pitched and ran a guerrilla QR-code sign campaign, one of the campaigns I'm proudest of.</p>
+        <div class="pills"><span class="pill">SOCIAL VIDEO</span><span class="pill">GUERRILLA</span><span class="pill">CAMPAIGN STRATEGY</span></div>
+      </article>
+      <article class="card ticket">
+        <div class="role">PRODUCT BUILD · FOR FOCAL POINT</div>
+        <h3>Call Review Lab</h3>
+        <div class="when">Live web platform · 2026</div>
+        <p>I designed and launched a web platform for a customer-relations consulting firm. It automatically pulls recorded sales calls, transcribes and grades them against the firm's coaching criteria, and tracks booking rates on a live dashboard with editable targets.</p>
+        <div class="pills"><span class="pill">PRODUCT DESIGN</span><span class="pill">AI TOOLS</span><span class="pill">DASHBOARDS</span></div>
+      </article>
+      <article class="card ticket">
+        <div class="role">PRODUCT IDEA · PLAYHOUSE</div>
+        <h3>Wild, Wild West Grant Finder</h3>
+        <div class="when">Prototype · 2026</div>
+        <p>An affordable AI tool that matches arts organizations with grants they qualify for across 11 western states, built so small and rural organizations can find funding without paying for a big database.</p>
+        <div class="pills"><span class="pill">GRANT RESEARCH</span><span class="pill">ACCESSIBILITY</span></div>
+      </article>
+      <article class="card ticket">
+        <div class="role">WEB &amp; BRAND DESIGN</div>
+        <h3>Websites with a point of view</h3>
+        <div class="when">Brand systems, event sites &amp; invitations</div>
+        <p>I design and build brand identities and websites, including this one and the Payton's Playhouse site, with booking pages, intake forms and payment policies.</p>
+        <div class="pills"><span class="pill">BRANDING</span><span class="pill">WEB</span><span class="pill">UX WRITING</span></div>
+      </article>
+      <article class="card ticket">
+        <div class="role">PHOTOGRAPHY</div>
+        <h3>A film-camera eye</h3>
+        <div class="when">Travel, portrait &amp; landscape</div>
+        <p>I've been a photographer for years. I've edited travel series like 35+ frames from Glacier National Park with my own Kodak Portra 400 film-emulation process, and I color-grade editorial portraits.</p>
+        <div class="pills"><span class="pill">ADOBE SUITE</span><span class="pill">CAPCUT</span><span class="pill">CANVA</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACT IV ============ -->
+<section class="act4" id="act-4">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="eyebrow">Act IV</div>
+      <h2>From the <em>press box</em></h2>
+      <p>Commentary, features and theater criticism, mostly about the artists and communities that make Utah weird and wonderful.</p>
+    </div>
+    <div class="press">
+      <article class="clip big">
+        <div class="src">OP-ED · THE SALT LAKE TRIBUNE · JAN 24, 2026</div>
+        <h3>Utah can't host the next Olympics until it has a major cultural shift</h3>
+        <p>Olympic hosts treat cultural infrastructure as seriously as stadiums. I argue that Utah needs real investment in contemporary arts, protected cultural spaces and artists as stakeholders, not performative inclusion, before it welcomes the world.</p>
+        <a class="read" href="https://www.sltrib.com/opinion/commentary/2026/01/24/voices-why-utah-isnt-ready-host/" target="_blank" rel="noopener">READ ON SLTRIB.COM →</a>
+      </article>
+      <article class="clip">
+        <div class="src">FEATURE · SLUG MAGAZINE · FEB 2024</div>
+        <h3>Reclaiming Heritage, Reimagining History: SLC Artists Manifest Their Own Destiny</h3>
+        <p>Four Salt Lake artists on reclaiming their heritage, their identity and their place in Utah's arts scene.</p>
+        <a class="read" href="https://www.slugmag.com/arts/art/interviews-features/reclaiming-heritage-reimagining-history-slc-artists-manifest-their-own-destiny/" target="_blank" rel="noopener">READ ON SLUG →</a>
+      </article>
+      <article class="clip">
+        <div class="src">ALUMNI FEATURE · NYU STEINHARDT</div>
+        <h3>Success Without Permission: Derick McKoy, Jr. (PAA '23)</h3>
+        <p>An interview with the founder of McKoy Dance Project on building a company on his own terms, mentorship and centering Black dancers.</p>
+        <a class="read" href="https://steinhardt.nyu.edu/news/success-without-permission-derick-mckoy-jr-paa-23" target="_blank" rel="noopener">READ ON NYU.EDU →</a>
+      </article>
+      <article class="clip">
+        <div class="src">LOCALIZED FEATURES · SLUG MAGAZINE</div>
+        <h3>Crewless &amp; Marion Skor</h3>
+        <p>Profiles of two Salt Lake acts: a trio that makes the music they want to hear, and an electronic-folk artist who builds whole worlds onstage.</p>
+        <a class="read" href="https://www.slugmag.com/authors/payton-rhyan/" target="_blank" rel="noopener">MORE ON SLUG →</a>
+      </article>
+      <article class="clip">
+        <div class="src">ESSAY · IN PROGRESS</div>
+        <h3>What are we willing to sacrifice to make art?</h3>
+        <p>A guest essay on access, nepotism and performative diversity in the arts, drawn from my own experience in elite theater training.</p>
+      </article>
+    </div>
+
+    <div class="reviews">
+      <div class="shelf">
+        <h3>✦ THEATER REVIEWS · SLUG</h3>
+        <ol>
+          <li><div><a href="https://www.slugmag.com/arts/art/performance-theatre/gross-indecency-reveals-the-trauma-and-trials-of-oscar-wilde/" target="_blank" rel="noopener">Gross Indecency Reveals the Trauma and Trials of Oscar Wilde</a><small>A play set in 1895 that still speaks to homophobia today</small></div></li>
+          <li><div><a href="https://www.slugmag.com/arts/art/performance-theatre/a-portrait-of-humor-and-sadness-in-the-melancholy-play/" target="_blank" rel="noopener">A Portrait of Humor and Sadness in The Melancholy Play</a><small>A funny, hopeful take on mental health</small></div></li>
+          <li><div><a href="https://www.slugmag.com/arts/art/performance-theatre/pride-month-starts-early-the-prom/" target="_blank" rel="noopener">Pride Month Starts Early at Pioneer Theatre Company's The Prom</a><small>A modern queer love story, flaws and all</small></div></li>
+          <li><div><a href="https://www.slugmag.com/arts/art/performance-theatre/slacs-summer-show-a-beautiful-day-in-the-neighborhood/" target="_blank" rel="noopener">SLAC's Summer Show: A Beautiful Day in the Neighborhood</a><small>Salt Lake Acting Company's satirical year in review</small></div></li>
+        </ol>
+      </div>
+      <div class="shelf">
+        <h3>✦ COMMUNITY &amp; ARTS FEATURES · SLUG</h3>
+        <ol>
+          <li><div><a href="https://www.slugmag.com/arts/art/performance-theatre/lords-of-misrule-theatre-company-where-punk-meets-play/" target="_blank" rel="noopener">Lords of Misrule Theatre Company: Where Punk Meets Play</a><small>A theater company with goals beyond institutional growth</small></div></li>
+          <li><div><a href="https://www.slugmag.com/arts/art/interviews-features/801-salon-accessible-art-spaces-born-from-creative-limitations/" target="_blank" rel="noopener">801 Salon: Accessible Art Spaces Born From Creative Limitations</a><small>Multidisciplinary art in unexpected places</small></div></li>
+          <li><div><a href="https://www.slugmag.com/community/not-a-safe-space-but-a-brave-space-greenhouse-effect-open-mic/" target="_blank" rel="noopener">Not a Safe Space But a Brave Space: Greenhouse Effect Open Mic</a><small>An open mic as a space for healing and connection</small></div></li>
+        </ol>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px"><a class="btn gold" href="https://www.slugmag.com/authors/payton-rhyan/" target="_blank" rel="noopener">ALL MY SLUG MAGAZINE CLIPS →</a></div>
+  </div>
+</section>
+
+<!-- ============ THESIS ============ -->
+<section class="thesis" id="research">
+  <div class="wrap">
+    <div class="sun" aria-hidden="true"><div class="seal"><div><b>Award-winning</b><span>NYU STEINHARDT · 2025</span></div></div></div>
+    <div>
+      <div class="eyebrow" style="color:var(--red)">Encore · Research</div>
+      <h2>Funding the Frontier</h2>
+      <p class="sub">Federal funding, cultural organizing and the resilience of rural arts organizations</p>
+      <p>For 25 years, the NEA's Challenge America grant gave $10,000 awards to small organizations, many of them rural. The NEA cancelled it starting in fiscal year 2026. My master's thesis studied five grantees in Pennsylvania, West Virginia, Georgia, Montana and Tennessee to learn what the grant made possible and what its loss puts at risk.</p>
+      <p>The grant was small in dollars but large in meaning. The bigger finding: these organizations survive through their communities. Farms, festivals, theaters and story traditions are the social infrastructure holding their towns together, and I argue that this <em>cultural organizing</em> deserves funding as a rural development strategy of its own.</p>
+      <div class="themes"><span>Funding fragility</span><span>Leadership burnout</span><span>Collective resilience</span><span>Identity rooted in place</span><span>The weight of federal recognition</span></div>
+      <p style="margin-top:20px"><span class="award">✦ OUTSTANDING RESEARCH AWARD · NYU STEINHARDT SCHOOL, 2025</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOLKIT ============ -->
+<section style="background:var(--blush-soft)" id="toolkit">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="eyebrow">Crew List</div>
+      <h2>The <em>toolkit</em></h2>
+    </div>
+    <div class="kit">
+      <div><h3>Program &amp; operations</h3><p>Program design, logistics, run of show, team leadership, vendor and partner management, impact reporting</p></div>
+      <div><h3>Grants &amp; nonprofits</h3><p>Grant writing and review, grantee engagement, workshops, board building, organizational systems</p></div>
+      <div><h3>Marketing &amp; media</h3><p>Brand strategy, social video, content calendars, guerrilla campaigns, Adobe Suite, CapCut, Canva</p></div>
+      <div><h3>Data &amp; tools</h3><p>Excel systems, dashboards, Beanstack, web design, AI-assisted workflows</p></div>
+      <div><h3>Writing &amp; research</h3><p>Arts criticism, profiles, op-eds, qualitative research, interviews, cultural policy</p></div>
+      <div><h3>Stagecraft</h3><p>Stage management, technical direction, production calendars, safety and crew coordination</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ENCORE / CONTACT ============ -->
+<section class="encore" id="encore">
+  <div class="wrap">
+    <svg class="phone" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="92" fill="#C9A24A"/><circle cx="100" cy="100" r="82" fill="#E6C878"/>
+      <g fill="#3E0913">
+        <circle cx="100" cy="38" r="12"/><circle cx="141" cy="52" r="12"/><circle cx="160" cy="88" r="12"/><circle cx="154" cy="128" r="12"/><circle cx="126" cy="156" r="12"/>
+        <circle cx="74" cy="156" r="12"/><circle cx="46" cy="128" r="12"/><circle cx="40" cy="88" r="12"/><circle cx="59" cy="52" r="12"/>
+      </g>
+      <circle cx="100" cy="100" r="40" fill="#FBF4EC"/>
+      <text x="100" y="94" text-anchor="middle" font-family="Gloock, Georgia, serif" font-size="13" fill="#5A0F1E">IT'S TIME</text>
+      <text x="100" y="112" text-anchor="middle" font-family="Gloock, Georgia, serif" font-size="13" fill="#5A0F1E">TO TALK</text>
+    </svg>
+    <h2>Encore?</h2>
+    <p>I'm open to roles and collaborations in arts and culture, programs, communications and storytelling, especially work that helps communities preserve and share their culture.</p>
+    <div class="envelope">
+      <div class="heart" aria-hidden="true">♥</div>
+      <div class="eyebrow" style="color:var(--gold-soft);margin-bottom:8px">Send a love letter</div>
+      <a class="mail" href="mailto:paytonrhyan@gmail.com">paytonrhyan@gmail.com</a>
+      <div class="links">
+        <a class="btn gold" href="https://linkedin.com/in/payton-rhyan-ma-4b1236260" target="_blank" rel="noopener">LINKEDIN</a>
+        <a class="btn ghost" href="https://www.slugmag.com/authors/payton-rhyan/" target="_blank" rel="noopener">SLUG CLIPS</a>
+        <a class="btn ghost" href="mailto:p8splayhouse@gmail.com">PLAYHOUSE BOOKINGS</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>✦ PAYTON RHYAN · SALT LAKE CITY, UTAH · THE SHOW GOES ON ✦</footer>
+
+</body>
+</html>
